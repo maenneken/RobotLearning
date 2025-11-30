@@ -1,0 +1,30 @@
+** compiled at:     Jun 23 2025 18:00:54
+** execution start: 2025-07-02 17:04:50:112562
+graph.cpp:initParameters:1570(3) opening config file 'rai.cfg'
+graph.cpp:initParameters:1577(3)  - failed
+graph.cpp:initParameters:1583(3) opening base config file '/root/local/rai/../local.cfg'
+graph.cpp:initParameters:1589(3)  - failed
+util.cpp:cd_file:1049(3) entering path '/home/simon/RobotLearning/shapenet/models' from '/home/simon/RobotLearning'
+util.cpp:getIs:1076(3) opening input file 'files'
+util.cpp:cd_base:1040(3) entering path '/home/simon/RobotLearning'
+shapenetGrasps.cpp:ShapenetGrasps:14(0) files: 1033ee86cc8bac4390962e4fb7072b86.shape.h5 ... ffe702c059d0fe5e6617a7fd9720002b.shape.h5
+shapenetGrasps.cpp:addSceneObject:33(0) loading shapenet object shapenet/models/1061c1b4af7fd99777f4e9e0a7e4c2.shape.h5
+kin.cpp:addH5Object:290(0) loading h5 object file shapenet/models/1061c1b4af7fd99777f4e9e0a7e4c2.shape.h5
+kin.cpp:addH5Object:294(0) added baseframe 'obj0'
+kin.cpp:addH5Object:309(0) added mesh with 2132 vertices in subframe
+kin.cpp:addH5Object:323(0) added 20000 points in subframe
+kin.cpp:addH5Object:347(0) added 64 convex-decomposed shapes in subframes
+kin.cpp:addH5Object:363(0) added inertia of mass 0.00760581 to base frame
+kin.cpp:addH5Object:367(0) transformed baseframe by [0.00754028, 0.022585, -0.0395197, 0.992379, -0.0815204, -0.0917064, -0.0113491] to make inertia centered and diagonal
+util.cpp:cd_file:1049(3) entering path '/home/simon/.local/lib/python3.10/site-packages/robotic/rai-robotModels/../rai-robotModels/scenarios' from '/home/simon/RobotLearning'
+util.cpp:getIs:1076(3) opening input file 'pandaFloatingGripper.g'
+util.cpp:cd_file:1049(3) entering path '/home/simon/.local/lib/python3.10/site-packages/robotic/rai-robotModels/scenarios/../panda' from '/home/simon/.local/lib/python3.10/site-packages/robotic/rai-robotModels/scenarios'
+util.cpp:getIs:1076(3) opening input file 'panda_gripper.g'
+util.cpp:cd_base:1040(3) entering path '/home/simon/.local/lib/python3.10/site-packages/robotic/rai-robotModels/scenarios'
+util.cpp:cd_file:1049(3) entering path '/home/simon/.local/lib/python3.10/site-packages/robotic/rai-robotModels/panda/meshes' from '/home/simon/.local/lib/python3.10/site-packages/robotic/rai-robotModels/scenarios'
+util.cpp:getIs:1076(3) opening input file 'hand.h5'
+util.cpp:cd_base:1040(3) entering path '/home/simon/.local/lib/python3.10/site-packages/robotic/rai-robotModels/scenarios'
+util.cpp:cd_file:1049(3) entering path '/home/simon/.local/lib/python3.10/site-packages/robotic/rai-robotModels/panda/meshes' from '/home/simon/.local/lib/python3.10/site-packages/robotic/rai-robotModels/scenarios'
+util.cpp:getIs:1076(3) opening input file 'finger.h5'
+util.cpp:cd_base:1040(3) entering path '/home/simon/.local/lib/python3.10/site-packages/robotic/rai-robotModels/scenarios'
+util.cpp:cd_base:1040(3) entering path '/home/simon/RobotLearning'
